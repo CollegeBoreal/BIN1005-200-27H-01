@@ -79,12 +79,6 @@ Le cours présente les concepts fondamentaux de l'architecture des ordinateurs [
 
 Les étudiants apprendront également la programmation en langage d'assemblage [1-1f1f4c].
 
-# 📚 Références
-
-[1-1f1f4c]: Hiver-2027-BIN-1005-200-01-Architecture-des-systèmes-informatiques.pdf
-
-【1-1f1f4c】
-
 # 📚 References
 
 [1-1f1f4c]: Hiver-2027-BIN-1005-200-01-Architecture-des-systèmes-informatiques.pdf
