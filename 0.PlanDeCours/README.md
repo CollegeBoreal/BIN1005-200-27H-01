@@ -32,7 +32,7 @@ Le cours couvre notamment :
 - Les compromis de conception liés à la fréquence d’horloge, à la taille du cache et à l’architecture du système
 - La programmation système à l’aide du langage d’assemblage
 
-[1-1f1f4c](1-1f1f4c)
+[1-1f1f4c]
 
 ## Ce que les étudiants apprendront
 
