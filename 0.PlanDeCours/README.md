@@ -79,4 +79,4 @@ Le cours **BIN 1005-200 Architecture des systèmes informatiques** permet aux é
 
 # 📚 References
 
-1-1f1f4c: Hiver-2027-BIN-1005-200-01-Architecture-des-systèmes-informatiques.pdf
+[1-1f1f4c]: Hiver-2027-BIN-1005-200-01-Architecture-des-systèmes-informatiques.pdf
