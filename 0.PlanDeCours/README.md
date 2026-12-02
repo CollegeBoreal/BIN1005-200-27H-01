@@ -45,7 +45,7 @@ Le cours couvre notamment :
 - Développer des programmes simples en langage d’assemblage.
 - Évaluer les compromis entre performance, coût et complexité des systèmes informatiques.
 
-【1-1f1f4c】
+[1-1f1f4c]
 
 ## Questions auxquelles le cours répond
 
@@ -56,7 +56,7 @@ Le cours couvre notamment :
 - Pourquoi les processeurs modernes possèdent-ils plusieurs cœurs ?
 - Comment le langage d’assemblage est-il traduit en opérations exécutées par le matériel ?
 
-【1-1f1f4c】
+[1-1f1f4c]
 
 ## Informations générales
 
@@ -69,15 +69,11 @@ Le cours couvre notamment :
 | Nombre d'heures | 42 heures |
 | Note de passage | 55 % |
 
-【1-1f1f4c】
+[1-1f1f4c]
 
 ## Résumé
 
 Le cours **BIN 1005-200 Architecture des systèmes informatiques** permet aux étudiants de comprendre le fonctionnement interne d’un ordinateur, depuis les jeux d’instructions et les processeurs jusqu’à la mémoire et aux systèmes multicœurs. Il constitue une base essentielle pour les études avancées en systèmes d’exploitation, réseaux, cybersécurité, génie logiciel et programmation de bas niveau.
-
-Le cours présente les concepts fondamentaux de l'architecture des ordinateurs [1-1f1f4c].
-
-Les étudiants apprendront également la programmation en langage d'assemblage [1-1f1f4c].
 
 # 📚 References
 
