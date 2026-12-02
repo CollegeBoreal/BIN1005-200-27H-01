@@ -76,3 +76,7 @@ Le cours couvre notamment :
 Le cours **BIN 1005-200 Architecture des systèmes informatiques** permet aux étudiants de comprendre le fonctionnement interne d’un ordinateur, depuis les jeux d’instructions et les processeurs jusqu’à la mémoire et aux systèmes multicœurs. Il constitue une base essentielle pour les études avancées en systèmes d’exploitation, réseaux, cybersécurité, génie logiciel et programmation de bas niveau.
 
 【1-1f1f4c】
+
+# 📚 References
+
+1-1f1f4c: Hiver-2027-BIN-1005-200-01-Architecture-des-systèmes-informatiques.pdf
